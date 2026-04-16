@@ -1,5 +1,7 @@
 # Testimonial Page
 
+**Live site:** https://mcastig.github.io/testimonial-page-react/
+
 A responsive testimonial page built with React 19, TypeScript, and Vite. Implements a pixel-faithful recreation of a Figma design across three breakpoints using CSS Grid, Flexbox, and the Sora typeface.
 
 ## Tech stack

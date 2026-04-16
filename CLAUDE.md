@@ -2,6 +2,9 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+**Live site:** https://mcastig.github.io/testimonial-page-react/
+**Repository:** https://github.com/mcastig/testimonial-page-react
+
 ## Commands
 
 ```bash
