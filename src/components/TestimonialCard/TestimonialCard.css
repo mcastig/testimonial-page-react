@@ -1,0 +1,77 @@
+.testimonial-card {
+  background: var(--color-white);
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 360px;
+  width: 100%;
+  box-shadow:
+    0 1px 3px rgba(0, 0, 0, 0.06),
+    0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+/* Google card — right-aligned in its flex column */
+.google-card {
+  align-self: flex-end;
+}
+
+/* Meta card — left-aligned in its flex column */
+.meta-card {
+  align-self: flex-start;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.brand-logo {
+  height: 22px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.reviewer-name {
+  font-size: var(--size-body2);
+  font-weight: 600;
+  color: var(--color-black);
+  margin-bottom: 6px;
+}
+
+.review-quote {
+  font-size: var(--size-body2);
+  font-weight: 400;
+  color: var(--color-dark-gray);
+  line-height: 1.55;
+}
+
+/* ===========================
+   Tablet — < 1024px
+   =========================== */
+@media (max-width: 1023px) {
+  .google-card {
+    align-self: flex-end;
+  }
+
+  .meta-card {
+    align-self: flex-end;
+    margin-right: 160px;
+  }
+}
+
+/* ===========================
+   Mobile — < 640px
+   =========================== */
+@media (max-width: 639px) {
+  .testimonial-card {
+    max-width: 100%;
+  }
+
+  .google-card,
+  .meta-card {
+    align-self: stretch;
+    margin-right: 0;
+  }
+}

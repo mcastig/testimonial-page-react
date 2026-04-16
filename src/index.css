@@ -1,0 +1,45 @@
+:root {
+  /* Brand Colors */
+  --color-yellow: #f5c044;
+  --color-green: #4ca154;
+  --color-black: #18181b;
+  --color-dark-gray: #52525a;
+  --color-light-gray: #d4d4d8;
+  --color-off-white: #fafaf9;
+  --color-white: #ffffff;
+
+  /* Typography */
+  --font: 'Sora', sans-serif;
+  --size-heading: 2.25rem;   /* 36px */
+  --size-body: 1.25rem;      /* 20px */
+  --size-body2: 1rem;        /* 16px */
+  --size-list: 0.875rem;     /* 14px */
+
+  font-family: var(--font);
+  font-size: 16px;
+  color: var(--color-black);
+  background-color: var(--color-off-white);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-off-white);
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

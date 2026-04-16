@@ -1,0 +1,11 @@
+.star-rating {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.star {
+  width: 20px;
+  height: 20px;
+  display: block;
+}

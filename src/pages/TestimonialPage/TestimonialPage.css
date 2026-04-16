@@ -1,0 +1,129 @@
+/* ===========================
+   Page wrapper
+   =========================== */
+.page {
+  width: 100%;
+  max-width: 1126px;
+  padding: 80px 100px;
+}
+
+/* ===========================
+   Main two-column grid
+   =========================== */
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 60px;
+  align-items: start;
+}
+
+/* ===========================
+   Content column
+   =========================== */
+.content-col {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Star badge circle */
+.star-badge {
+  width: 48px;
+  height: 48px;
+  background-color: var(--color-yellow);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  flex-shrink: 0;
+  align-self: flex-start;
+}
+
+.badge-star {
+  width: 26px;
+  height: 26px;
+  filter: brightness(0) invert(1);
+}
+
+/* Heading */
+.heading {
+  font-size: var(--size-heading);
+  font-weight: 700;
+  color: var(--color-black);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+/* Body description */
+.description {
+  font-size: var(--size-body);
+  font-weight: 400;
+  color: var(--color-dark-gray);
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+/* Checklist */
+.checklist {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.checklist-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: var(--size-list);
+  font-weight: 400;
+  color: var(--color-dark-gray);
+  line-height: 1.5;
+}
+
+.check-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* ===========================
+   Cards column
+   =========================== */
+.cards-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ===========================
+   Tablet — < 1024px
+   =========================== */
+@media (max-width: 1023px) {
+  .page {
+    padding: 60px 48px;
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+    row-gap: 48px;
+  }
+}
+
+/* ===========================
+   Mobile — < 640px
+   =========================== */
+@media (max-width: 639px) {
+  .page {
+    padding: 40px 24px;
+  }
+
+  .heading {
+    font-size: 1.75rem;
+  }
+
+  .description {
+    font-size: 1rem;
+  }
+}
